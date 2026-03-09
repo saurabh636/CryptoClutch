@@ -1,0 +1,1 @@
+./Release/bitcoinapi.cpp.o ./Release/main.cpp.o ./Release/Crypto.cpp.o   
